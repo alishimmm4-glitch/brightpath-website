@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 480" role="img" aria-label="Illustration of a team around a table">
+<rect width="640" height="480" rx="28" fill="#FFF4D6"/>
+<ellipse cx="320" cy="330" rx="230" ry="60" fill="#fff" stroke="#1F2A44" stroke-width="6"/>
+<g stroke="#1F2A44" stroke-width="6"><circle cx="190" cy="200" r="38" fill="#9BD8D4"/><circle cx="320" cy="170" r="42" fill="#FFC857"/><circle cx="450" cy="200" r="38" fill="#B7C9F2"/></g>
+<g fill="none" stroke="#1F2A44" stroke-width="6" stroke-linecap="round"><path d="M140 290 q50-60 100 0"/><path d="M265 270 q55-70 110 0"/><path d="M400 290 q50-60 100 0"/></g>
+<rect x="290" y="312" width="60" height="22" rx="4" fill="#1A9E9A"/>
+</svg>

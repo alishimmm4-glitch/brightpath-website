@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>BrightPath Studio | Animated Responsive Business Website</title>
+  <meta name="description" content="BrightPath Studio designs premium, animated websites and brands for growing businesses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+  <script>document.documentElement.classList.add('js');</script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- NAVIGATION BAR -->
+  <header class="site-header" id="header">
+    <nav class="navbar container" aria-label="Main navigation">
+      <a href="#home" class="logo"><span class="logo-mark">B</span>BrightPath</a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false" aria-controls="navLinks">
+        <span class="bar"></span><span class="bar"></span><span class="bar"></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li style="--i:1"><a href="#home">Home</a></li>
+        <li style="--i:2"><a href="#about">About</a></li>
+        <li style="--i:3"><a href="#services">Services</a></li>
+        <li style="--i:4"><a href="#process">Process</a></li>
+        <li style="--i:5"><a href="#work">Our Work</a></li>
+        <li style="--i:6"><a href="#contact" class="btn btn-small">Get in touch</a></li>
+      </ul>
+    </nav>
+  </header>
+  <div class="overlay" id="overlay"></div>
+
+  <main>
+    <!-- HERO SECTION -->
+    <section class="hero" id="home">
+      <div class="blob blob-1" aria-hidden="true"></div>
+      <div class="blob blob-2" aria-hidden="true"></div>
+
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <span class="badge intro" style="--d:0"><i class="dot"></i> Now booking projects for 2027</span>
+          <h1 class="intro" style="--d:1">Websites that make your <span class="rotator" id="rotator">business</span> look <span class="marker">unforgettable.</span></h1>
+          <p class="lead intro" style="--d:2">We design fast, animated and mobile-ready websites that turn visitors into loyal customers.</p>
+
+          <div class="hero-buttons intro" style="--d:3">
+            <a href="#contact" class="btn btn-large">Get a free quote</a>
+            <a href="#work" class="btn btn-outline btn-large">View our work</a>
+          </div>
+
+          <ul class="hero-stats intro" style="--d:4">
+            <li><strong><span class="count" data-to="120">0</span>+</strong><span>Projects</span></li>
+            <li><strong><span class="count" data-to="98">0</span>%</strong><span>Happy clients</span></li>
+            <li><strong><span class="count" data-to="8">0</span> yrs</strong><span>Experience</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-visual intro" style="--d:2">
+          <img src="images/hero.svg" alt="Illustration of a laptop showing a business dashboard" width="640" height="480">
+          <div class="chip chip-top"><span class="chip-icon">&#9889;</span><div><strong>Fast loading</strong><small>Under 2 seconds</small></div></div>
+          <div class="chip chip-bottom"><span class="chip-icon">&#11088;</span><div><strong>5.0 rating</strong><small>From 80+ reviews</small></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- MARQUEE STRIP -->
+    <section class="marquee" aria-label="Our clients">
+      <div class="marquee-track">
+        <ul><li>Corner Cafe</li><li>Golden Bakes</li><li>Urban Threads</li><li>FitHub</li><li>GreenLeaf</li><li>Corner Cafe</li><li>Golden Bakes</li><li>Urban Threads</li><li>FitHub</li><li>GreenLeaf</li></ul>
+        <ul aria-hidden="true"><li>Corner Cafe</li><li>Golden Bakes</li><li>Urban Threads</li><li>FitHub</li><li>GreenLeaf</li><li>Corner Cafe</li><li>Golden Bakes</li><li>Urban Threads</li><li>FitHub</li><li>GreenLeaf</li></ul>
+      </div>
+    </section>
+
+    <!--  ABOUT US -->
+    <section class="section" id="about">
+      <div class="container about-inner">
+        <div class="about-image reveal from-left">
+          <div class="ring" aria-hidden="true"></div>
+          <img src="images/about.svg" alt="Illustration of the BrightPath team working around a table" width="640" height="480" loading="lazy">
+        </div>
+        <div class="about-text reveal from-right">
+          <h2 class="section-title">About us</h2>
+          <p>We are a small team of designers and developers who started BrightPath Studio in 2018. We believe a great website should feel simple for your customers and effortless for you.</p>
+          <p>We listen first, design for real people, and launch on time. Every project includes support after launch.</p>
+          <ul class="about-points">
+            <li>Custom design, never templates</li>
+            <li>Friendly team, plain language</li>
+            <li>Free support for 30 days</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVICE CARDS -->
+    <section class="section section-alt" id="services">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">What we do</h2>
+          <p>Three services that cover everything a growing business needs online.</p>
+        </div>
+
+        <div class="cards">
+          <article class="card reveal" style="--d:0">
+            <div class="card-icon icon-teal" aria-hidden="true">&#128187;</div>
+            <h3>Web design</h3>
+            <p>Clean, mobile-friendly websites that load fast and make it easy for visitors to contact you.</p>
+            <a href="#contact" class="card-link">Learn more</a>
+          </article>
+          <article class="card reveal" style="--d:1">
+            <div class="card-icon icon-yellow" aria-hidden="true">&#127912;</div>
+            <h3>Branding</h3>
+            <p>Logos, colours and style guides that help customers recognise and remember your business.</p>
+            <a href="#contact" class="card-link">Learn more</a>
+          </article>
+          <article class="card reveal" style="--d:2">
+            <div class="card-icon icon-blue" aria-hidden="true">&#128200;</div>
+            <h3>Digital marketing</h3>
+            <p>Search, social media and email campaigns that bring in steady, measurable growth.</p>
+            <a href="#contact" class="card-link">Learn more</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROCESS (CSS Grid) -->
+    <section class="section" id="process">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">How we work</h2>
+          <p>A simple four-step process, so you always know what happens next.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step reveal" style="--d:0"><span class="step-num">1</span><h3>Discover</h3><p>We learn about your business, goals and customers.</p></li>
+          <li class="step reveal" style="--d:1"><span class="step-num">2</span><h3>Design</h3><p>You review clear mockups before we write any code.</p></li>
+          <li class="step reveal" style="--d:2"><span class="step-num">3</span><h3>Build</h3><p>We develop a fast, responsive site and test it on every device.</p></li>
+          <li class="step reveal" style="--d:3"><span class="step-num">4</span><h3>Launch</h3><p>We go live together and support you after launch.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- OUR WORK (CSS Grid) -->
+    <section class="section section-alt" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">Our work</h2>
+          <p>A few recent projects from clients across different industries.</p>
+        </div>
+
+        <div class="gallery">
+          <figure class="gallery-item reveal" style="--d:0">
+            <img src="images/project1.svg" alt="Cafe website project preview" width="400" height="300" loading="lazy">
+            <figcaption><span>Corner Cafe website</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--d:1">
+            <img src="images/project2.svg" alt="Brand identity project preview" width="400" height="300" loading="lazy">
+            <figcaption><span>Golden Bakes brand identity</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--d:2">
+            <img src="images/project3.svg" alt="Online store project preview" width="400" height="300" loading="lazy">
+            <figcaption><span>Urban Threads online store</span></figcaption>
+          </figure>
+          <figure class="gallery-item reveal" style="--d:3">
+            <img src="images/project4.svg" alt="Fitness app project preview" width="400" height="300" loading="lazy">
+            <figcaption><span>FitHub landing page</span></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- TESTIMONIALS  -->
+    <section class="section" id="reviews">
+      <div class="container">
+        <div class="section-head reveal">
+          <h2 class="section-title">What clients say</h2>
+        </div>
+
+        <div class="reviews">
+          <blockquote class="review reveal" style="--d:0">
+            <p>Our bookings went up within a month of launching the new site. The team was quick and easy to work with.</p>
+            <footer><span class="avatar">SA</span><div><strong>Sara Ahmed</strong><small>Owner, Corner Cafe</small></div></footer>
+          </blockquote>
+          <blockquote class="review reveal" style="--d:1">
+            <p>They understood our brand straight away. The new logo and website look far more professional.</p>
+            <footer><span class="avatar">HK</span><div><strong>Hamza Khan</strong><small>Founder, Urban Threads</small></div></footer>
+          </blockquote>
+          <blockquote class="review reveal" style="--d:2">
+            <p>Clear communication, fair pricing and delivered on the promised date. Highly recommended.</p>
+            <footer><span class="avatar">AM</span><div><strong>Ayesha Malik</strong><small>Manager, FitHub</small></div></footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="cta reveal">
+          <div class="cta-text">
+            <h2>Ready to start your project?</h2>
+            <p>Tell us about your business and we will reply within one working day.</p>
+            <a href="mailto:hello@brightpathstudio.example" class="mail-link">hello@brightpathstudio.example</a>
+          </div>
+
+          <form class="cta-form" action="#" onsubmit="event.preventDefault(); this.reset(); document.getElementById('formNote').textContent='Thanks! We will be in touch soon.';">
+            <label for="name">Your name</label>
+            <input type="text" id="name" name="name" placeholder="Your name" required>
+            <label for="email">Email address</label>
+            <input type="email" id="email" name="email" placeholder="you@example.com" required>
+            <label for="msg">Project details</label>
+            <textarea id="msg" name="msg" rows="3" placeholder="Tell us what you need" required></textarea>
+            <button type="submit" class="btn btn-dark">Send message</button>
+            <p id="formNote" class="form-note" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a href="#home" class="logo"><span class="logo-mark">B</span>BrightPath</a>
+      <ul class="footer-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#work">Our Work</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <p>&copy; 2026 BrightPath Studio. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    // ---------- Hamburger menu ----------
+    const toggle = document.getElementById('menuToggle');
+    const links = document.getElementById('navLinks');
+    const overlay = document.getElementById('overlay');
+
+    function setMenu(open) {
+      links.classList.toggle('open', open);
+      overlay.classList.toggle('show', open);
+      toggle.classList.toggle('active', open);
+      document.body.classList.toggle('no-scroll', open);
+      toggle.setAttribute('aria-expanded', open);
+      toggle.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    }
+    toggle.addEventListener('click', () => setMenu(!links.classList.contains('open')));
+    overlay.addEventListener('click', () => setMenu(false));
+    links.querySelectorAll('a').forEach(a => a.addEventListener('click', () => setMenu(false)));
+    addEventListener('keydown', e => { if (e.key === 'Escape') setMenu(false); });
+    addEventListener('resize', () => { if (innerWidth >= 992) setMenu(false); });
+
+    // ---------- Header shadow + scroll progress bar ----------
+    const header = document.getElementById('header');
+    const progress = document.getElementById('progress');
+    addEventListener('scroll', () => {
+      header.classList.toggle('scrolled', scrollY > 10);
+      const max = document.documentElement.scrollHeight - innerHeight;
+      progress.style.transform = 'scaleX(' + (max > 0 ? scrollY / max : 0) + ')';
+    }, { passive: true });
+
+    // ---------- Reveal on scroll ----------
+    const items = document.querySelectorAll('.reveal');
+    if ('IntersectionObserver' in window) {
+      const io = new IntersectionObserver(entries => {
+        entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+      }, { threshold: 0.15 });
+      items.forEach(el => io.observe(el));
+    } else {
+      items.forEach(el => el.classList.add('visible'));
+    }
+
+    // ---------- Animated counters ----------
+    document.querySelectorAll('.count').forEach(el => {
+      const to = +el.dataset.to, start = performance.now(), dur = 1600;
+      (function tick(now) {
+        const p = Math.min((now - start) / dur, 1);
+        el.textContent = Math.round(to * (1 - Math.pow(1 - p, 3)));
+        if (p < 1) requestAnimationFrame(tick);
+      })(start);
+    });
+
+    // ---------- Rotating word in the headline ----------
+    const words = ['business', 'cafe', 'shop', 'startup', 'brand'];
+    const rot = document.getElementById('rotator');
+    let w = 0;
+    setInterval(() => {
+      rot.classList.add('out');
+      setTimeout(() => { w = (w + 1) % words.length; rot.textContent = words[w]; rot.classList.remove('out'); }, 350);
+    }, 2600);
+  </script>
+</body>
+</html>

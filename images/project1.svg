@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Cafe website project preview">
+<rect width="400" height="300" fill="#E6F4F3"/>
+<rect x="40" y="50" width="320" height="200" rx="14" fill="#fff" stroke="#1F2A44" stroke-width="5"/>
+<rect x="64" y="76" width="110" height="14" rx="7" fill="#1A9E9A"/>
+<rect x="64" y="110" width="150" height="70" rx="8" fill="#E6F4F3"/>
+<rect x="230" y="110" width="106" height="70" rx="8" fill="#1A9E9A" opacity=".6"/>
+<rect x="64" y="200" width="272" height="10" rx="5" fill="#D5DEEA"/>
+</svg>
